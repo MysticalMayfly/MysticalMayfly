@@ -1,42 +1,7 @@
 {
   "user": "MysticalMayfly",
-  "updated": "2026-12-12T22:23:15+00:00",
+  "updated": "2026-12-13T21:51:31+00:00",
   "days": [
-    {
-      "date": "2025-12-07",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-08",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-09",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-10",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-11",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-12",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-13",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-14",
       "level": 0,
@@ -1855,12 +1820,17 @@
     {
       "date": "2026-12-12",
       "level": 2,
-      "count": 4
+      "count": 5
+    },
+    {
+      "date": "2026-12-13",
+      "level": 2,
+      "count": 3
     }
   ],
   "stats": {
-    "total": 229,
-    "current_streak": 11,
+    "total": 233,
+    "current_streak": 12,
     "longest_streak": 27,
     "best_day": {
       "date": "2026-10-16",
